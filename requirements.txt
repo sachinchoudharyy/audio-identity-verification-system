@@ -1,0 +1,35 @@
+# Core
+numpy>=1.23
+scipy>=1.10
+pandas>=2.0
+
+# Audio Processing
+librosa>=0.10.1
+soundfile>=0.12.1
+ffmpeg-python>=0.2.0
+noisereduce>=3.0.0
+
+# Speech Recognition
+openai-whisper>=20231117
+
+# NLP
+spacy>=3.7.2
+sentence-transformers>=2.2.2
+regex>=2023.12.25
+
+# ML Backend
+torch>=2.0
+torchaudio>=2.0
+
+# API & Backend (Future deployment)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+
+# Utilities
+python-dotenv>=1.0
+loguru>=0.7.2
+pydantic>=2.6
+
+# File handling
+moviepy>=1.0.3
+tqdm>=4.66.1
